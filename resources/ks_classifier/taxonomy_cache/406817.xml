@@ -1,0 +1,78 @@
+<?xml version="1.0" ?>
+<!DOCTYPE TaxaSet PUBLIC "-//NLM//DTD Taxon, 14th January 2002//EN" "https://www.ncbi.nlm.nih.gov/entrez/query/DTD/taxon.dtd">
+<TaxaSet><Taxon>
+    <TaxId>406817</TaxId>
+    <ScientificName>Xenorhabdus nematophila ATCC 19061</ScientificName>
+    <OtherNames>
+        <EquivalentName>Xenorhabdus nematophila str. ATCC 19061</EquivalentName>
+        <EquivalentName>Xenorhabdus nematophila strain ATCC 19061</EquivalentName>
+        <Name>
+            <ClassCDE>misspelling</ClassCDE>
+            <DispName>Xenorhabdus nematophila ATCC19061</DispName>
+        </Name>
+    </OtherNames>
+    <ParentTaxId>628</ParentTaxId>
+    <Rank>strain</Rank>
+    <Division>Bacteria</Division>
+    <GeneticCode>
+        <GCId>11</GCId>
+        <GCName>Bacterial, Archaeal and Plant Plastid</GCName>
+    </GeneticCode>
+    <MitoGeneticCode>
+        <MGCId>0</MGCId>
+        <MGCName>Unspecified</MGCName>
+    </MitoGeneticCode>
+    <Lineage>cellular organisms; Bacteria; Pseudomonadati; Pseudomonadota; Gammaproteobacteria; Enterobacterales; Morganellaceae; Xenorhabdus; Xenorhabdus nematophila</Lineage>
+    <LineageEx>
+        <Taxon>
+            <TaxId>131567</TaxId>
+            <ScientificName>cellular organisms</ScientificName>
+            <Rank>cellular root</Rank>
+        </Taxon>
+        <Taxon>
+            <TaxId>2</TaxId>
+            <ScientificName>Bacteria</ScientificName>
+            <Rank>domain</Rank>
+        </Taxon>
+        <Taxon>
+            <TaxId>3379134</TaxId>
+            <ScientificName>Pseudomonadati</ScientificName>
+            <Rank>kingdom</Rank>
+        </Taxon>
+        <Taxon>
+            <TaxId>1224</TaxId>
+            <ScientificName>Pseudomonadota</ScientificName>
+            <Rank>phylum</Rank>
+        </Taxon>
+        <Taxon>
+            <TaxId>1236</TaxId>
+            <ScientificName>Gammaproteobacteria</ScientificName>
+            <Rank>class</Rank>
+        </Taxon>
+        <Taxon>
+            <TaxId>91347</TaxId>
+            <ScientificName>Enterobacterales</ScientificName>
+            <Rank>order</Rank>
+        </Taxon>
+        <Taxon>
+            <TaxId>1903414</TaxId>
+            <ScientificName>Morganellaceae</ScientificName>
+            <Rank>family</Rank>
+        </Taxon>
+        <Taxon>
+            <TaxId>626</TaxId>
+            <ScientificName>Xenorhabdus</ScientificName>
+            <Rank>genus</Rank>
+        </Taxon>
+        <Taxon>
+            <TaxId>628</TaxId>
+            <ScientificName>Xenorhabdus nematophila</ScientificName>
+            <Rank>species</Rank>
+        </Taxon>
+    </LineageEx>
+    <CreateDate>2006/10/10 12:51:23</CreateDate>
+    <UpdateDate>2018/11/23 17:31:12</UpdateDate>
+    <PubDate>2007/02/02 18:00:05</PubDate>
+</Taxon>
+
+</TaxaSet>

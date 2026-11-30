@@ -1,0 +1,78 @@
+<?xml version="1.0" ?>
+<!DOCTYPE TaxaSet PUBLIC "-//NLM//DTD Taxon, 14th January 2002//EN" "https://www.ncbi.nlm.nih.gov/entrez/query/DTD/taxon.dtd">
+<TaxaSet><Taxon>
+    <TaxId>378806</TaxId>
+    <ScientificName>Allostigmatella aurantiaca DW4/3-1</ScientificName>
+    <OtherNames>
+        <EquivalentName>Stigmatella aurantiaca DW4/3-1</EquivalentName>
+    </OtherNames>
+    <ParentTaxId>41</ParentTaxId>
+    <Rank>strain</Rank>
+    <Division>Bacteria</Division>
+    <GeneticCode>
+        <GCId>11</GCId>
+        <GCName>Bacterial, Archaeal and Plant Plastid</GCName>
+    </GeneticCode>
+    <MitoGeneticCode>
+        <MGCId>0</MGCId>
+        <MGCName>Unspecified</MGCName>
+    </MitoGeneticCode>
+    <Lineage>cellular organisms; Bacteria; Pseudomonadati; Myxococcota; Myxococcia; Myxococcales; Cystobacterineae; Archangiaceae; Allostigmatella; Allostigmatella aurantiaca</Lineage>
+    <LineageEx>
+        <Taxon>
+            <TaxId>131567</TaxId>
+            <ScientificName>cellular organisms</ScientificName>
+            <Rank>cellular root</Rank>
+        </Taxon>
+        <Taxon>
+            <TaxId>2</TaxId>
+            <ScientificName>Bacteria</ScientificName>
+            <Rank>domain</Rank>
+        </Taxon>
+        <Taxon>
+            <TaxId>3379134</TaxId>
+            <ScientificName>Pseudomonadati</ScientificName>
+            <Rank>kingdom</Rank>
+        </Taxon>
+        <Taxon>
+            <TaxId>2818505</TaxId>
+            <ScientificName>Myxococcota</ScientificName>
+            <Rank>phylum</Rank>
+        </Taxon>
+        <Taxon>
+            <TaxId>32015</TaxId>
+            <ScientificName>Myxococcia</ScientificName>
+            <Rank>class</Rank>
+        </Taxon>
+        <Taxon>
+            <TaxId>29</TaxId>
+            <ScientificName>Myxococcales</ScientificName>
+            <Rank>order</Rank>
+        </Taxon>
+        <Taxon>
+            <TaxId>80811</TaxId>
+            <ScientificName>Cystobacterineae</ScientificName>
+            <Rank>suborder</Rank>
+        </Taxon>
+        <Taxon>
+            <TaxId>39</TaxId>
+            <ScientificName>Archangiaceae</ScientificName>
+            <Rank>family</Rank>
+        </Taxon>
+        <Taxon>
+            <TaxId>40</TaxId>
+            <ScientificName>Allostigmatella</ScientificName>
+            <Rank>genus</Rank>
+        </Taxon>
+        <Taxon>
+            <TaxId>41</TaxId>
+            <ScientificName>Allostigmatella aurantiaca</ScientificName>
+            <Rank>species</Rank>
+        </Taxon>
+    </LineageEx>
+    <CreateDate>2006/03/30 14:52:28</CreateDate>
+    <UpdateDate>2026/06/30 14:39:30</UpdateDate>
+    <PubDate>2006/04/03 18:00:04</PubDate>
+</Taxon>
+
+</TaxaSet>

@@ -1,0 +1,59 @@
+{
+  "format": "hapto_ks_reference_curation_v1",
+  "inputs": {
+    "mibig_fasta": {
+      "bytes": 31833799,
+      "path": "db/mibig/mibig_prot_seqs_4.0.fasta",
+      "sha256": "4b196343ed82d49f2b8f3babe89d512b92f0e026040fa50b15eeb97950717e8b"
+    },
+    "mibig_json_count": 3013,
+    "mibig_json_dir": "db/mibig/json/mibig_json_4.0",
+    "pkzilla_faa": {
+      "bytes": 141873,
+      "path": "resources/seeds/pkzilla_seeds.faa",
+      "sha256": "be27d9b355b8d534f3554fff1d7a15b9a24dfcccae0a9f638d7555f54bd650c4"
+    },
+    "pufa_faa": {
+      "bytes": 5829,
+      "path": "resources/seeds/pufa_neg_controls.faa",
+      "sha256": "f81d9420dbaf4e1a22104f9ec912a8ad0342c96527d48512a4f490c25771e720"
+    },
+    "seeds_manifest": {
+      "bytes": 6998,
+      "path": "resources/seeds/manifest.tsv",
+      "sha256": "5f1332cac7414083cc7267b3bbe39ae29ac307a40ebee75a805b863bb6af462a"
+    }
+  },
+  "outputs": {
+    "ks_reference_manifest_tsv": {
+      "bytes": 140525,
+      "path": "resources/ks_classifier/ks_reference_manifest.tsv",
+      "sha256": "29bc20d43e15c05ae6399eb3f36d61c74f10bd081d7875204ff91e9a03a5f372"
+    },
+    "ks_reference_proteins_faa": {
+      "bytes": 1078342,
+      "path": "resources/ks_classifier/ks_reference_proteins.faa",
+      "sha256": "1145c3fe797e91d725482b18fea1e024e6c96ce5aaf1bce2fca4c0a6d9d8cb13"
+    }
+  },
+  "reference_set_version": "ks_ref_v1",
+  "script": "workflow/scripts/prepare_ks_references.py",
+  "selection_rule": "active + class=PKS + subclass=Type I + active pks-modular module with ks_domain; quality recorded per record (user-approved deviation 2026-11-27: local MIBiG 4.0 has zero active+high records; see ledger R-0156/R-0157)",
+  "summary": {
+    "bgcs_with_exact_join": 81,
+    "candidate_bgcs": 86,
+    "distinct_taxids_verified": 72,
+    "label_counts": {
+      "FAS_KAS": 2,
+      "PKZILLA_like": 4,
+      "PUFA_synthase": 1,
+      "bacterial_modular_PKS": 281
+    },
+    "reference_proteins": 288,
+    "rejected_mappings": 26
+  },
+  "versions": {
+    "biopython": "1.88",
+    "python": "3.11.18"
+  }
+}
