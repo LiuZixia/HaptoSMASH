@@ -10,6 +10,10 @@ __pycache__
 *.brawn_cache
 .mypy_cache
 .pytest_cache
+tmp/
+/data
+/db
+/results
 *.dmnd
 *.hmm.h3f
 *.hmm.h3i
@@ -25,6 +29,7 @@ antismash/modules/clusterblast/data/sub/proteins.json
 antismash/modules/clusterblast/test/data/**/proteins.json
 antismash/modules/terpene/data/all_profiles.hmm
 antismash/outputs/html/js/antismash.js
+antismash/outputs/html/css/*.css
 antismash.egg-info/*
 **/.ropeproject/*
 .vim/*
@@ -51,3 +56,9 @@ nisin/*
 !antismash/common/subprocessing/test/data/*
 # the docker container files should always be kept
 !docker
+!/config/
+!/envs/
+!/workflow/
+!/resources/
+!/.qoder/
+!/.qoder/rules/
