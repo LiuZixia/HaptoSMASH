@@ -29,6 +29,7 @@ antismash/modules/clusterblast/data/sub/proteins.json
 antismash/modules/clusterblast/test/data/**/proteins.json
 antismash/modules/terpene/data/all_profiles.hmm
 antismash/outputs/html/js/antismash.js
+antismash/outputs/html/css/*.css
 antismash.egg-info/*
 **/.ropeproject/*
 .vim/*
