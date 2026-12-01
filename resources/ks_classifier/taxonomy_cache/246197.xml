@@ -1,0 +1,79 @@
+<?xml version="1.0" ?>
+<!DOCTYPE TaxaSet PUBLIC "-//NLM//DTD Taxon, 14th January 2002//EN" "https://www.ncbi.nlm.nih.gov/entrez/query/DTD/taxon.dtd">
+<TaxaSet><Taxon>
+    <TaxId>246197</TaxId>
+    <ScientificName>Myxococcus xanthus DK 1622</ScientificName>
+    <OtherNames>
+        <EquivalentName>Myxococcus xanthus str. DK 1622</EquivalentName>
+        <EquivalentName>Myxococcus xanthus strain DK 1622</EquivalentName>
+    </OtherNames>
+    <ParentTaxId>34</ParentTaxId>
+    <Rank>strain</Rank>
+    <Division>Bacteria</Division>
+    <GeneticCode>
+        <GCId>11</GCId>
+        <GCName>Bacterial, Archaeal and Plant Plastid</GCName>
+    </GeneticCode>
+    <MitoGeneticCode>
+        <MGCId>0</MGCId>
+        <MGCName>Unspecified</MGCName>
+    </MitoGeneticCode>
+    <Lineage>cellular organisms; Bacteria; Pseudomonadati; Myxococcota; Myxococcia; Myxococcales; Cystobacterineae; Myxococcaceae; Myxococcus; Myxococcus xanthus</Lineage>
+    <LineageEx>
+        <Taxon>
+            <TaxId>131567</TaxId>
+            <ScientificName>cellular organisms</ScientificName>
+            <Rank>cellular root</Rank>
+        </Taxon>
+        <Taxon>
+            <TaxId>2</TaxId>
+            <ScientificName>Bacteria</ScientificName>
+            <Rank>domain</Rank>
+        </Taxon>
+        <Taxon>
+            <TaxId>3379134</TaxId>
+            <ScientificName>Pseudomonadati</ScientificName>
+            <Rank>kingdom</Rank>
+        </Taxon>
+        <Taxon>
+            <TaxId>2818505</TaxId>
+            <ScientificName>Myxococcota</ScientificName>
+            <Rank>phylum</Rank>
+        </Taxon>
+        <Taxon>
+            <TaxId>32015</TaxId>
+            <ScientificName>Myxococcia</ScientificName>
+            <Rank>class</Rank>
+        </Taxon>
+        <Taxon>
+            <TaxId>29</TaxId>
+            <ScientificName>Myxococcales</ScientificName>
+            <Rank>order</Rank>
+        </Taxon>
+        <Taxon>
+            <TaxId>80811</TaxId>
+            <ScientificName>Cystobacterineae</ScientificName>
+            <Rank>suborder</Rank>
+        </Taxon>
+        <Taxon>
+            <TaxId>31</TaxId>
+            <ScientificName>Myxococcaceae</ScientificName>
+            <Rank>family</Rank>
+        </Taxon>
+        <Taxon>
+            <TaxId>32</TaxId>
+            <ScientificName>Myxococcus</ScientificName>
+            <Rank>genus</Rank>
+        </Taxon>
+        <Taxon>
+            <TaxId>34</TaxId>
+            <ScientificName>Myxococcus xanthus</ScientificName>
+            <Rank>species</Rank>
+        </Taxon>
+    </LineageEx>
+    <CreateDate>2003/09/25 11:08:34</CreateDate>
+    <UpdateDate>2018/11/23 18:03:04</UpdateDate>
+    <PubDate>2003/09/24 18:02:47</PubDate>
+</Taxon>
+
+</TaxaSet>

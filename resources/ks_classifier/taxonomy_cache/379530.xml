@@ -1,0 +1,83 @@
+<?xml version="1.0" ?>
+<!DOCTYPE TaxaSet PUBLIC "-//NLM//DTD Taxon, 14th January 2002//EN" "https://www.ncbi.nlm.nih.gov/entrez/query/DTD/taxon.dtd">
+<TaxaSet><Taxon>
+    <TaxId>379530</TaxId>
+    <ScientificName>Cylindrospermum licheniforme UTEX B 2014</ScientificName>
+    <OtherNames>
+        <Synonym>Cylindrospermum licheniforme ATCC 29412</Synonym>
+        <EquivalentName>Cylindrospermum licheniforme UTEX 2014</EquivalentName>
+        <Name>
+            <ClassCDE>misspelling</ClassCDE>
+            <DispName>Cylindrospermum licheniforme UTEX 'B 2014'</DispName>
+        </Name>
+    </OtherNames>
+    <ParentTaxId>184932</ParentTaxId>
+    <Rank>strain</Rank>
+    <Division>Bacteria</Division>
+    <GeneticCode>
+        <GCId>11</GCId>
+        <GCName>Bacterial, Archaeal and Plant Plastid</GCName>
+    </GeneticCode>
+    <MitoGeneticCode>
+        <MGCId>0</MGCId>
+        <MGCName>Unspecified</MGCName>
+    </MitoGeneticCode>
+    <Lineage>cellular organisms; Bacteria; Bacillati; Cyanobacteriota/Melainabacteria group; Cyanobacteriota; Cyanophyceae; Nostocales; Nostocaceae; Cylindrospermum; Cylindrospermum licheniforme</Lineage>
+    <LineageEx>
+        <Taxon>
+            <TaxId>131567</TaxId>
+            <ScientificName>cellular organisms</ScientificName>
+            <Rank>cellular root</Rank>
+        </Taxon>
+        <Taxon>
+            <TaxId>2</TaxId>
+            <ScientificName>Bacteria</ScientificName>
+            <Rank>domain</Rank>
+        </Taxon>
+        <Taxon>
+            <TaxId>1783272</TaxId>
+            <ScientificName>Bacillati</ScientificName>
+            <Rank>kingdom</Rank>
+        </Taxon>
+        <Taxon>
+            <TaxId>1798711</TaxId>
+            <ScientificName>Cyanobacteriota/Melainabacteria group</ScientificName>
+            <Rank>clade</Rank>
+        </Taxon>
+        <Taxon>
+            <TaxId>1117</TaxId>
+            <ScientificName>Cyanobacteriota</ScientificName>
+            <Rank>phylum</Rank>
+        </Taxon>
+        <Taxon>
+            <TaxId>3028117</TaxId>
+            <ScientificName>Cyanophyceae</ScientificName>
+            <Rank>class</Rank>
+        </Taxon>
+        <Taxon>
+            <TaxId>1161</TaxId>
+            <ScientificName>Nostocales</ScientificName>
+            <Rank>order</Rank>
+        </Taxon>
+        <Taxon>
+            <TaxId>1162</TaxId>
+            <ScientificName>Nostocaceae</ScientificName>
+            <Rank>family</Rank>
+        </Taxon>
+        <Taxon>
+            <TaxId>56106</TaxId>
+            <ScientificName>Cylindrospermum</ScientificName>
+            <Rank>genus</Rank>
+        </Taxon>
+        <Taxon>
+            <TaxId>184932</TaxId>
+            <ScientificName>Cylindrospermum licheniforme</ScientificName>
+            <Rank>species</Rank>
+        </Taxon>
+    </LineageEx>
+    <CreateDate>2006/04/04 15:48:36</CreateDate>
+    <UpdateDate>2022/01/12 18:22:52</UpdateDate>
+    <PubDate>2006/04/07 18:00:01</PubDate>
+</Taxon>
+
+</TaxaSet>

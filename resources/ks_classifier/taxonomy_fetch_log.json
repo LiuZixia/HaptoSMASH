@@ -1,0 +1,364 @@
+{
+  "fetches": [
+    {
+      "cache": "resources/ks_classifier/taxonomy_cache/34.xml",
+      "fetched": "cache",
+      "ncbi_taxid": 34
+    },
+    {
+      "cache": "resources/ks_classifier/taxonomy_cache/41.xml",
+      "fetched": "cache",
+      "ncbi_taxid": 41
+    },
+    {
+      "cache": "resources/ks_classifier/taxonomy_cache/45.xml",
+      "fetched": "cache",
+      "ncbi_taxid": 45
+    },
+    {
+      "cache": "resources/ks_classifier/taxonomy_cache/52.xml",
+      "fetched": "cache",
+      "ncbi_taxid": 52
+    },
+    {
+      "cache": "resources/ks_classifier/taxonomy_cache/56.xml",
+      "fetched": "cache",
+      "ncbi_taxid": 56
+    },
+    {
+      "cache": "resources/ks_classifier/taxonomy_cache/562.xml",
+      "fetched": "cache",
+      "ncbi_taxid": 562
+    },
+    {
+      "cache": "resources/ks_classifier/taxonomy_cache/1888.xml",
+      "fetched": "cache",
+      "ncbi_taxid": 1888
+    },
+    {
+      "cache": "resources/ks_classifier/taxonomy_cache/1890.xml",
+      "fetched": "cache",
+      "ncbi_taxid": 1890
+    },
+    {
+      "cache": "resources/ks_classifier/taxonomy_cache/1894.xml",
+      "fetched": "cache",
+      "ncbi_taxid": 1894
+    },
+    {
+      "cache": "resources/ks_classifier/taxonomy_cache/1912.xml",
+      "fetched": "cache",
+      "ncbi_taxid": 1912
+    },
+    {
+      "cache": "resources/ks_classifier/taxonomy_cache/1935.xml",
+      "fetched": "cache",
+      "ncbi_taxid": 1935
+    },
+    {
+      "cache": "resources/ks_classifier/taxonomy_cache/2017.xml",
+      "fetched": "cache",
+      "ncbi_taxid": 2017
+    },
+    {
+      "cache": "resources/ks_classifier/taxonomy_cache/28893.xml",
+      "fetched": "cache",
+      "ncbi_taxid": 28893
+    },
+    {
+      "cache": "resources/ks_classifier/taxonomy_cache/29309.xml",
+      "fetched": "cache",
+      "ncbi_taxid": 29309
+    },
+    {
+      "cache": "resources/ks_classifier/taxonomy_cache/32049.xml",
+      "fetched": "cache",
+      "ncbi_taxid": 32049
+    },
+    {
+      "cache": "resources/ks_classifier/taxonomy_cache/41951.xml",
+      "fetched": "cache",
+      "ncbi_taxid": 41951
+    },
+    {
+      "cache": "resources/ks_classifier/taxonomy_cache/46165.xml",
+      "fetched": "cache",
+      "ncbi_taxid": 46165
+    },
+    {
+      "cache": "resources/ks_classifier/taxonomy_cache/46182.xml",
+      "fetched": "cache",
+      "ncbi_taxid": 46182
+    },
+    {
+      "cache": "resources/ks_classifier/taxonomy_cache/47763.xml",
+      "fetched": "cache",
+      "ncbi_taxid": 47763
+    },
+    {
+      "cache": "resources/ks_classifier/taxonomy_cache/47872.xml",
+      "fetched": "cache",
+      "ncbi_taxid": 47872
+    },
+    {
+      "cache": "resources/ks_classifier/taxonomy_cache/54571.xml",
+      "fetched": "cache",
+      "ncbi_taxid": 54571
+    },
+    {
+      "cache": "resources/ks_classifier/taxonomy_cache/66423.xml",
+      "fetched": "cache",
+      "ncbi_taxid": 66423
+    },
+    {
+      "cache": "resources/ks_classifier/taxonomy_cache/66431.xml",
+      "fetched": "cache",
+      "ncbi_taxid": 66431
+    },
+    {
+      "cache": "resources/ks_classifier/taxonomy_cache/67339.xml",
+      "fetched": "cache",
+      "ncbi_taxid": 67339
+    },
+    {
+      "cache": "resources/ks_classifier/taxonomy_cache/67366.xml",
+      "fetched": "cache",
+      "ncbi_taxid": 67366
+    },
+    {
+      "cache": "resources/ks_classifier/taxonomy_cache/68214.xml",
+      "fetched": "cache",
+      "ncbi_taxid": 68214
+    },
+    {
+      "cache": "resources/ks_classifier/taxonomy_cache/146923.xml",
+      "fetched": "cache",
+      "ncbi_taxid": 146923
+    },
+    {
+      "cache": "resources/ks_classifier/taxonomy_cache/158786.xml",
+      "fetched": "cache",
+      "ncbi_taxid": 158786
+    },
+    {
+      "cache": "resources/ks_classifier/taxonomy_cache/243265.xml",
+      "fetched": "cache",
+      "ncbi_taxid": 243265
+    },
+    {
+      "cache": "resources/ks_classifier/taxonomy_cache/246197.xml",
+      "fetched": "cache",
+      "ncbi_taxid": 246197
+    },
+    {
+      "cache": "resources/ks_classifier/taxonomy_cache/263358.xml",
+      "fetched": "cache",
+      "ncbi_taxid": 263358
+    },
+    {
+      "cache": "resources/ks_classifier/taxonomy_cache/267608.xml",
+      "fetched": "cache",
+      "ncbi_taxid": 267608
+    },
+    {
+      "cache": "resources/ks_classifier/taxonomy_cache/267872.xml",
+      "fetched": "cache",
+      "ncbi_taxid": 267872
+    },
+    {
+      "cache": "resources/ks_classifier/taxonomy_cache/271848.xml",
+      "fetched": "cache",
+      "ncbi_taxid": 271848
+    },
+    {
+      "cache": "resources/ks_classifier/taxonomy_cache/278992.xml",
+      "fetched": "cache",
+      "ncbi_taxid": 278992
+    },
+    {
+      "cache": "resources/ks_classifier/taxonomy_cache/285557.xml",
+      "fetched": "cache",
+      "ncbi_taxid": 285557
+    },
+    {
+      "cache": "resources/ks_classifier/taxonomy_cache/316284.xml",
+      "fetched": "cache",
+      "ncbi_taxid": 316284
+    },
+    {
+      "cache": "resources/ks_classifier/taxonomy_cache/319633.xml",
+      "fetched": "cache",
+      "ncbi_taxid": 319633
+    },
+    {
+      "cache": "resources/ks_classifier/taxonomy_cache/334858.xml",
+      "fetched": "cache",
+      "ncbi_taxid": 334858
+    },
+    {
+      "cache": "resources/ks_classifier/taxonomy_cache/378806.xml",
+      "fetched": "cache",
+      "ncbi_taxid": 378806
+    },
+    {
+      "cache": "resources/ks_classifier/taxonomy_cache/379530.xml",
+      "fetched": "cache",
+      "ncbi_taxid": 379530
+    },
+    {
+      "cache": "resources/ks_classifier/taxonomy_cache/390239.xml",
+      "fetched": "cache",
+      "ncbi_taxid": 390239
+    },
+    {
+      "cache": "resources/ks_classifier/taxonomy_cache/394095.xml",
+      "fetched": "cache",
+      "ncbi_taxid": 394095
+    },
+    {
+      "cache": "resources/ks_classifier/taxonomy_cache/405948.xml",
+      "fetched": "cache",
+      "ncbi_taxid": 405948
+    },
+    {
+      "cache": "resources/ks_classifier/taxonomy_cache/406817.xml",
+      "fetched": "cache",
+      "ncbi_taxid": 406817
+    },
+    {
+      "cache": "resources/ks_classifier/taxonomy_cache/414689.xml",
+      "fetched": "cache",
+      "ncbi_taxid": 414689
+    },
+    {
+      "cache": "resources/ks_classifier/taxonomy_cache/457406.xml",
+      "fetched": "cache",
+      "ncbi_taxid": 457406
+    },
+    {
+      "cache": "resources/ks_classifier/taxonomy_cache/465541.xml",
+      "fetched": "cache",
+      "ncbi_taxid": 465541
+    },
+    {
+      "cache": "resources/ks_classifier/taxonomy_cache/467194.xml",
+      "fetched": "cache",
+      "ncbi_taxid": 467194
+    },
+    {
+      "cache": "resources/ks_classifier/taxonomy_cache/478021.xml",
+      "fetched": "cache",
+      "ncbi_taxid": 478021
+    },
+    {
+      "cache": "resources/ks_classifier/taxonomy_cache/489825.xml",
+      "fetched": "cache",
+      "ncbi_taxid": 489825
+    },
+    {
+      "cache": "resources/ks_classifier/taxonomy_cache/497965.xml",
+      "fetched": "cache",
+      "ncbi_taxid": 497965
+    },
+    {
+      "cache": "resources/ks_classifier/taxonomy_cache/529089.xml",
+      "fetched": "cache",
+      "ncbi_taxid": 529089
+    },
+    {
+      "cache": "resources/ks_classifier/taxonomy_cache/568701.xml",
+      "fetched": "cache",
+      "ncbi_taxid": 568701
+    },
+    {
+      "cache": "resources/ks_classifier/taxonomy_cache/639005.xml",
+      "fetched": "cache",
+      "ncbi_taxid": 639005
+    },
+    {
+      "cache": "resources/ks_classifier/taxonomy_cache/639006.xml",
+      "fetched": "cache",
+      "ncbi_taxid": 639006
+    },
+    {
+      "cache": "resources/ks_classifier/taxonomy_cache/675526.xml",
+      "fetched": "cache",
+      "ncbi_taxid": 675526
+    },
+    {
+      "cache": "resources/ks_classifier/taxonomy_cache/889268.xml",
+      "fetched": "cache",
+      "ncbi_taxid": 889268
+    },
+    {
+      "cache": "resources/ks_classifier/taxonomy_cache/889487.xml",
+      "fetched": "cache",
+      "ncbi_taxid": 889487
+    },
+    {
+      "cache": "resources/ks_classifier/taxonomy_cache/995841.xml",
+      "fetched": "cache",
+      "ncbi_taxid": 995841
+    },
+    {
+      "cache": "resources/ks_classifier/taxonomy_cache/1006598.xml",
+      "fetched": "cache",
+      "ncbi_taxid": 1006598
+    },
+    {
+      "cache": "resources/ks_classifier/taxonomy_cache/1068630.xml",
+      "fetched": "cache",
+      "ncbi_taxid": 1068630
+    },
+    {
+      "cache": "resources/ks_classifier/taxonomy_cache/1169167.xml",
+      "fetched": "cache",
+      "ncbi_taxid": 1169167
+    },
+    {
+      "cache": "resources/ks_classifier/taxonomy_cache/1173023.xml",
+      "fetched": "cache",
+      "ncbi_taxid": 1173023
+    },
+    {
+      "cache": "resources/ks_classifier/taxonomy_cache/1214242.xml",
+      "fetched": "cache",
+      "ncbi_taxid": 1214242
+    },
+    {
+      "cache": "resources/ks_classifier/taxonomy_cache/1265399.xml",
+      "fetched": "cache",
+      "ncbi_taxid": 1265399
+    },
+    {
+      "cache": "resources/ks_classifier/taxonomy_cache/1288082.xml",
+      "fetched": "cache",
+      "ncbi_taxid": 1288082
+    },
+    {
+      "cache": "resources/ks_classifier/taxonomy_cache/1454205.xml",
+      "fetched": "cache",
+      "ncbi_taxid": 1454205
+    },
+    {
+      "cache": "resources/ks_classifier/taxonomy_cache/1661387.xml",
+      "fetched": "cache",
+      "ncbi_taxid": 1661387
+    },
+    {
+      "cache": "resources/ks_classifier/taxonomy_cache/1826667.xml",
+      "fetched": "cache",
+      "ncbi_taxid": 1826667
+    },
+    {
+      "cache": "resources/ks_classifier/taxonomy_cache/2834438.xml",
+      "fetched": "cache",
+      "ncbi_taxid": 2834438
+    },
+    {
+      "cache": "resources/ks_classifier/taxonomy_cache/2878388.xml",
+      "fetched": "cache",
+      "ncbi_taxid": 2878388
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+<?xml version="1.0" ?>
+<!DOCTYPE TaxaSet PUBLIC "-//NLM//DTD Taxon, 14th January 2002//EN" "https://www.ncbi.nlm.nih.gov/entrez/query/DTD/taxon.dtd">
+<TaxaSet><Taxon>
+    <TaxId>243265</TaxId>
+    <ScientificName>Photorhabdus laumondii subsp. laumondii TTO1</ScientificName>
+    <OtherNames>
+        <Synonym>Photorhabdus luminescens subsp. laumondii TTO1</Synonym>
+    </OtherNames>
+    <ParentTaxId>141679</ParentTaxId>
+    <Rank>strain</Rank>
+    <Division>Bacteria</Division>
+    <GeneticCode>
+        <GCId>11</GCId>
+        <GCName>Bacterial, Archaeal and Plant Plastid</GCName>
+    </GeneticCode>
+    <MitoGeneticCode>
+        <MGCId>0</MGCId>
+        <MGCName>Unspecified</MGCName>
+    </MitoGeneticCode>
+    <Lineage>cellular organisms; Bacteria; Pseudomonadati; Pseudomonadota; Gammaproteobacteria; Enterobacterales; Morganellaceae; Photorhabdus; Photorhabdus laumondii; Photorhabdus laumondii subsp. laumondii</Lineage>
+    <LineageEx>
+        <Taxon>
+            <TaxId>131567</TaxId>
+            <ScientificName>cellular organisms</ScientificName>
+            <Rank>cellular root</Rank>
+        </Taxon>
+        <Taxon>
+            <TaxId>2</TaxId>
+            <ScientificName>Bacteria</ScientificName>
+            <Rank>domain</Rank>
+        </Taxon>
+        <Taxon>
+            <TaxId>3379134</TaxId>
+            <ScientificName>Pseudomonadati</ScientificName>
+            <Rank>kingdom</Rank>
+        </Taxon>
+        <Taxon>
+            <TaxId>1224</TaxId>
+            <ScientificName>Pseudomonadota</ScientificName>
+            <Rank>phylum</Rank>
+        </Taxon>
+        <Taxon>
+            <TaxId>1236</TaxId>
+            <ScientificName>Gammaproteobacteria</ScientificName>
+            <Rank>class</Rank>
+        </Taxon>
+        <Taxon>
+            <TaxId>91347</TaxId>
+            <ScientificName>Enterobacterales</ScientificName>
+            <Rank>order</Rank>
+        </Taxon>
+        <Taxon>
+            <TaxId>1903414</TaxId>
+            <ScientificName>Morganellaceae</ScientificName>
+            <Rank>family</Rank>
+        </Taxon>
+        <Taxon>
+            <TaxId>29487</TaxId>
+            <ScientificName>Photorhabdus</ScientificName>
+            <Rank>genus</Rank>
+        </Taxon>
+        <Taxon>
+            <TaxId>2218628</TaxId>
+            <ScientificName>Photorhabdus laumondii</ScientificName>
+            <Rank>species</Rank>
+        </Taxon>
+        <Taxon>
+            <TaxId>141679</TaxId>
+            <ScientificName>Photorhabdus laumondii subsp. laumondii</ScientificName>
+            <Rank>subspecies</Rank>
+        </Taxon>
+    </LineageEx>
+    <CreateDate>2003/08/22 10:44:58</CreateDate>
+    <UpdateDate>2018/06/07 15:13:00</UpdateDate>
+    <PubDate>2003/09/30 18:04:08</PubDate>
+</Taxon>
+
+</TaxaSet>

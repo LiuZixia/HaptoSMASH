@@ -1,0 +1,84 @@
+<?xml version="1.0" ?>
+<!DOCTYPE TaxaSet PUBLIC "-//NLM//DTD Taxon, 14th January 2002//EN" "https://www.ncbi.nlm.nih.gov/entrez/query/DTD/taxon.dtd">
+<TaxaSet><Taxon>
+    <TaxId>271848</TaxId>
+    <ScientificName>Burkholderia thailandensis E264</ScientificName>
+    <OtherNames>
+        <Synonym>Burkholderia thailandensis ATCC 700388</Synonym>
+        <EquivalentName>Burkholderia thailandensis str. E264</EquivalentName>
+        <EquivalentName>Burkholderia thailandensis strain E264</EquivalentName>
+        <Name>
+            <ClassCDE>misspelling</ClassCDE>
+            <DispName>Burkholderia thailandensis ATCC 70038</DispName>
+        </Name>
+    </OtherNames>
+    <ParentTaxId>57975</ParentTaxId>
+    <Rank>strain</Rank>
+    <Division>Bacteria</Division>
+    <GeneticCode>
+        <GCId>11</GCId>
+        <GCName>Bacterial, Archaeal and Plant Plastid</GCName>
+    </GeneticCode>
+    <MitoGeneticCode>
+        <MGCId>0</MGCId>
+        <MGCName>Unspecified</MGCName>
+    </MitoGeneticCode>
+    <Lineage>cellular organisms; Bacteria; Pseudomonadati; Pseudomonadota; Betaproteobacteria; Burkholderiales; Burkholderiaceae; Burkholderia; pseudomallei group; Burkholderia thailandensis</Lineage>
+    <LineageEx>
+        <Taxon>
+            <TaxId>131567</TaxId>
+            <ScientificName>cellular organisms</ScientificName>
+            <Rank>cellular root</Rank>
+        </Taxon>
+        <Taxon>
+            <TaxId>2</TaxId>
+            <ScientificName>Bacteria</ScientificName>
+            <Rank>domain</Rank>
+        </Taxon>
+        <Taxon>
+            <TaxId>3379134</TaxId>
+            <ScientificName>Pseudomonadati</ScientificName>
+            <Rank>kingdom</Rank>
+        </Taxon>
+        <Taxon>
+            <TaxId>1224</TaxId>
+            <ScientificName>Pseudomonadota</ScientificName>
+            <Rank>phylum</Rank>
+        </Taxon>
+        <Taxon>
+            <TaxId>28216</TaxId>
+            <ScientificName>Betaproteobacteria</ScientificName>
+            <Rank>class</Rank>
+        </Taxon>
+        <Taxon>
+            <TaxId>80840</TaxId>
+            <ScientificName>Burkholderiales</ScientificName>
+            <Rank>order</Rank>
+        </Taxon>
+        <Taxon>
+            <TaxId>119060</TaxId>
+            <ScientificName>Burkholderiaceae</ScientificName>
+            <Rank>family</Rank>
+        </Taxon>
+        <Taxon>
+            <TaxId>32008</TaxId>
+            <ScientificName>Burkholderia</ScientificName>
+            <Rank>genus</Rank>
+        </Taxon>
+        <Taxon>
+            <TaxId>111527</TaxId>
+            <ScientificName>pseudomallei group</ScientificName>
+            <Rank>species group</Rank>
+        </Taxon>
+        <Taxon>
+            <TaxId>57975</TaxId>
+            <ScientificName>Burkholderia thailandensis</ScientificName>
+            <Rank>species</Rank>
+        </Taxon>
+    </LineageEx>
+    <CreateDate>2004/04/16 12:20:03</CreateDate>
+    <UpdateDate>2018/11/23 17:31:12</UpdateDate>
+    <PubDate>2004/05/14 18:00:27</PubDate>
+</Taxon>
+
+</TaxaSet>

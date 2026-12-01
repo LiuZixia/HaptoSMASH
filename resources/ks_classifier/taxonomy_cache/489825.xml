@@ -1,0 +1,87 @@
+<?xml version="1.0" ?>
+<!DOCTYPE TaxaSet PUBLIC "-//NLM//DTD Taxon, 14th January 2002//EN" "https://www.ncbi.nlm.nih.gov/entrez/query/DTD/taxon.dtd">
+<TaxaSet><Taxon>
+    <TaxId>489825</TaxId>
+    <ScientificName>Moorena producens 3L</ScientificName>
+    <OtherNames>
+        <Synonym>Lyngbya majuscula 3L</Synonym>
+        <Synonym>Moorea producens NAK12DEC93-3La</Synonym>
+        <Name>
+            <ClassCDE>misspelling</ClassCDE>
+            <DispName>Lyngbya majuscula 3L B</DispName>
+        </Name>
+        <Name>
+            <ClassCDE>misspelling</ClassCDE>
+            <DispName>Moorea producta 3L</DispName>
+        </Name>
+    </OtherNames>
+    <ParentTaxId>1155739</ParentTaxId>
+    <Rank>strain</Rank>
+    <Division>Bacteria</Division>
+    <GeneticCode>
+        <GCId>11</GCId>
+        <GCName>Bacterial, Archaeal and Plant Plastid</GCName>
+    </GeneticCode>
+    <MitoGeneticCode>
+        <MGCId>0</MGCId>
+        <MGCName>Unspecified</MGCName>
+    </MitoGeneticCode>
+    <Lineage>cellular organisms; Bacteria; Bacillati; Cyanobacteriota/Melainabacteria group; Cyanobacteriota; Cyanophyceae; Coleofasciculales; Coleofasciculaceae; Moorena; Moorena producens</Lineage>
+    <LineageEx>
+        <Taxon>
+            <TaxId>131567</TaxId>
+            <ScientificName>cellular organisms</ScientificName>
+            <Rank>cellular root</Rank>
+        </Taxon>
+        <Taxon>
+            <TaxId>2</TaxId>
+            <ScientificName>Bacteria</ScientificName>
+            <Rank>domain</Rank>
+        </Taxon>
+        <Taxon>
+            <TaxId>1783272</TaxId>
+            <ScientificName>Bacillati</ScientificName>
+            <Rank>kingdom</Rank>
+        </Taxon>
+        <Taxon>
+            <TaxId>1798711</TaxId>
+            <ScientificName>Cyanobacteriota/Melainabacteria group</ScientificName>
+            <Rank>clade</Rank>
+        </Taxon>
+        <Taxon>
+            <TaxId>1117</TaxId>
+            <ScientificName>Cyanobacteriota</ScientificName>
+            <Rank>phylum</Rank>
+        </Taxon>
+        <Taxon>
+            <TaxId>3028117</TaxId>
+            <ScientificName>Cyanophyceae</ScientificName>
+            <Rank>class</Rank>
+        </Taxon>
+        <Taxon>
+            <TaxId>3079753</TaxId>
+            <ScientificName>Coleofasciculales</ScientificName>
+            <Rank>order</Rank>
+        </Taxon>
+        <Taxon>
+            <TaxId>1892251</TaxId>
+            <ScientificName>Coleofasciculaceae</ScientificName>
+            <Rank>family</Rank>
+        </Taxon>
+        <Taxon>
+            <TaxId>1155738</TaxId>
+            <ScientificName>Moorena</ScientificName>
+            <Rank>genus</Rank>
+        </Taxon>
+        <Taxon>
+            <TaxId>1155739</TaxId>
+            <ScientificName>Moorena producens</ScientificName>
+            <Rank>species</Rank>
+        </Taxon>
+    </LineageEx>
+    <CreateDate>2007/12/18 16:27:36</CreateDate>
+    <UpdateDate>2021/11/21 18:19:58</UpdateDate>
+    <PubDate>2007/12/24 18:00:05</PubDate>
+</Taxon>
+
+</TaxaSet>

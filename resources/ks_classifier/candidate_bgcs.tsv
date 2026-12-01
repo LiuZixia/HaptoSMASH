@@ -1,0 +1,87 @@
+bgc_accession	bgc_version	organism	ncbi_taxid	mibig_status	mibig_quality	n_active_ks_modules	n_ks_genes	n_exact_joins
+BGC0000001	5	Verrucosispora maris AB-18-032	263358	active	questionable	7	3	3
+BGC0000017	5	[Oscillatoria] sp. PCC 6506	272129	active	questionable	3	3	0
+BGC0000023	5	Stigmatella aurantiaca DW4/3-1	378806	active	questionable	8	6	6
+BGC0000024	5	Streptomyces thioluteus	66431	active	questionable	3	3	3
+BGC0000028	5	Streptomyces lohii	390239	active	questionable	11	5	5
+BGC0000029	5	Streptomyces sp. DSM 21069	639005	active	questionable	12	6	6
+BGC0000031	5	Streptomyces parvulus	146923	active	questionable	6	5	5
+BGC0000036	5	Streptomyces antibioticus	1890	active	questionable	12	6	6
+BGC0000055	5	Saccharopolyspora erythraea NRRL 2338	405948	active	questionable	6	3	3
+BGC0000072	5	Pyxidicoccus fallax	394095	active	questionable	7	6	6
+BGC0000094	5	Streptomyces venezuelae	54571	active	questionable	7	4	4
+BGC0000097	5	Streptomyces sp. MP39-85	639006	active	questionable	13	7	7
+BGC0000110	5	Streptomyces orinoci	67339	active	questionable	5	4	4
+BGC0000115	5	Streptomyces noursei ATCC 11455	316284	active	questionable	19	6	6
+BGC0000122	5	Nannocystis pusilla	889268	active	questionable	4	1	1
+BGC0000144	5	Streptomyces albus	1888	active	questionable	15	9	9
+BGC0000147	5	Sorangium cellulosum	56	active	questionable	8	2	2
+BGC0000149	5	Sorangium cellulosum	56	active	questionable	15	7	7
+BGC0000151	5	Streptomyces ambofaciens ATCC 23877	278992	active	questionable	25	9	9
+BGC0000153	5	Stigmatella aurantiaca Sg a15	675526	active	questionable	9	8	8
+BGC0000158	5	Streptomyces griseochromogenes	68214	active	questionable	10	2	2
+BGC0000159	5	Streptomyces spiroverticillatus	67366	active	questionable	12	3	3
+BGC0000345	5	Streptomyces hygroscopicus	1912	active	questionable	1	1	1
+BGC0000346	5	Goodfellowiella coeruleoviolacea	334858	active	questionable	1	1	1
+BGC0000380	5	Sorangium cellulosum	56	active	questionable	4	3	3
+BGC0000383	5	Photorhabdus laumondii subsp. laumondii TTO1	243265	active	questionable	1	1	1
+BGC0000393	5	Myxococcus xanthus DK 1622	246197	active	questionable	1	1	1
+BGC0000954	5	Chondromyces crocatus	52	active	questionable	11	9	9
+BGC0000955	5	Myxococcus xanthus	34	active	questionable	1	1	1
+BGC0000958	5	Streptomyces sp. S4	889487	active	questionable	1	1	1
+BGC0000963	5	Streptomyces verticillus	29309	active	questionable	1	1	1
+BGC0000969	5	Chondromyces crocatus	52	active	questionable	3	2	2
+BGC0000970	5	Chondromyces crocatus	52	active	questionable	5	5	5
+BGC0000971	5	Streptomyces cinnabarigriseus	319633	active	questionable	1	1	1
+BGC0000972	5	Escherichia coli	562	active	questionable	2	2	2
+BGC0000973	5	Streptomyces sp. CS40	1068630	active	questionable	1	1	1
+BGC0000976	5	Moorea producens 3L	489825	active	questionable	9	9	9
+BGC0000978	5	Cylindrospermopsis raciborskii AWT205	478021	active	questionable	5	5	5
+BGC0001000	5	Lyngbya majuscula	158786	active	questionable	1	1	1
+BGC0001003	5	Kitasatospora aureofaciens	1894	active	questionable	7	4	4
+BGC0001004	5	Streptomyces sp. SCSIO 01127	1035052	active	questionable	12	5	0
+BGC0001010	5	Melittangium lichenicola	45	active	questionable	4	4	4
+BGC0001014	5	Ralstonia solanacearum GMI1000	267608	active	questionable	1	1	1
+BGC0001017	5	Microcystis aeruginosa PCC 7806	267872	active	questionable	3	3	3
+BGC0001019	5	Sorangium cellulosum	56	active	questionable	6	6	0
+BGC0001023	5	Stigmatella aurantiaca	41	active	questionable	1	1	1
+BGC0001024	5	Stigmatella aurantiaca DW4/3-1	378806	active	questionable	5	4	4
+BGC0001034	5	Sorangium cellulosum	56	active	questionable	7	6	0
+BGC0001038	5	Nonomuraea spiralis	46182	active	questionable	3	2	2
+BGC0001046	5	Streptomyces lydicus	47763	active	questionable	8	3	3
+BGC0001048	5	Streptoalloteichus hindustanus	2017	active	questionable	1	1	1
+BGC0001051	5	Sorangium cellulosum	56	active	questionable	10	3	3
+BGC0001052	5	Streptomyces sp. 307-9	529089	active	questionable	8	3	3
+BGC0001054	5	Xenorhabdus nematophila ATCC 19061	406817	active	questionable	4	3	3
+BGC0001056	5	Serratia plymuthica RVH1	1006598	active	questionable	1	1	1
+BGC0001058	5	Streptomyces flavoviridis	28893	active	questionable	1	1	1
+BGC0001064	5	Cylindrospermum licheniforme UTEX B 2014	379530	active	questionable	2	2	2
+BGC0001066	5	Streptomyces violaceoruber	1935	active	questionable	8	1	1
+BGC0001070	5	Streptomyces collinus Tu 365	1214242	active	questionable	2	1	1
+BGC0001071	4	Nostoc sp. 'Peltigera membranacea cyanobiont'	414689	active	questionable	1	1	1
+BGC0001072	5	Streptomyces antibioticus	1890	active	questionable	5	3	3
+BGC0001102	5	Burkholderia thailandensis E264; ATCC 700388	271848	active	questionable	1	1	1
+BGC0001119	5	Streptomyces sp. HKI0576	995841	active	questionable	8	5	5
+BGC0001159	5	Streptomyces sp. CNQ-418	467194	active	questionable	3	2	2
+BGC0001160	5	Synechococcus sp. PCC 7002	32049	active	questionable	1	1	1
+BGC0001161	5	Moorea bouillonii PNG	568701	active	questionable	1	1	1
+BGC0001162	3	Moorea producens JHB	1454205	active	questionable	1	1	1
+BGC0001163	3	Moorea producens 3L	489825	active	questionable	1	1	1
+BGC0001164	3	Cyanothece sp. PCC 7822	497965	active	questionable	1	1	1
+BGC0001165	5	Lyngbya majuscula	158786	active	questionable	8	8	8
+BGC0001169	5	Streptomyces sp. SCSIO 03032	2878388	active	questionable	9	6	6
+BGC0001172	5	Streptomyces sp. CNH-287	1288082	active	questionable	3	2	2
+BGC0001231	5	Jahnella sp. MSr9139	1434086	active	questionable	6	6	0
+BGC0001327	5	Micromonospora purpureochromogenes	47872	active	questionable	2	2	2
+BGC0001328	5	Micromonospora sp. M42	457406	active	questionable	1	1	1
+BGC0001330	5	Micromonospora sp. RV43	1661387	active	questionable	3	3	3
+BGC0001331	5	Salinispora arenicola CNR107	1169167	active	questionable	3	3	3
+BGC0001433	5	Streptomyces argillaceus	41951	active	questionable	6	3	3
+BGC0001467	5	Fischerella sp. PCC 9431	1173023	active	questionable	2	2	2
+BGC0001477	5	Streptomyces sp. ID38640	1265399	active	questionable	17	8	8
+BGC0001856	4	Streptomyces caniferus	285557	active	questionable	22	8	8
+BGC0002072	3	Streptomyces sp. Mg1	465541	active	questionable	29	9	9
+BGC0002101	3	Streptomyces sp. CMB-0406 CBM-0406	1826667	active	questionable	13	7	7
+BGC0002104	3	Streptomyces eurocidicus ATCC 27428	66423	active	questionable	15	5	5
+BGC0002124	3	Actinomadura verrucosospora NRRL:B18236	46165	active	questionable	15	7	7
+BGC0002131	4	Chloroflexi bacterium TSY	2834438	active	questionable	2	2	2
